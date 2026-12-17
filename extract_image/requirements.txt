@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+opencv-python
+onnxruntime
+aiohttp
+openai
+python-multipart==0.0.9
